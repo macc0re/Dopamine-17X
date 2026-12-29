@@ -54,7 +54,7 @@ Technical notes and research documents are indexed here so they are easy to find
 | Document | Description | Status |
 | --- | --- | --- |
 | [SPTM](Documentation/SPTM.md) | Secure Page Table Monitor: architecture, relationship with TXM and PPL, and relevance to the project's A15 reference device. | Available |
-| TXM | Trusted Execution Monitor and its documented relationship with SPTM. | Planned |
+| [TXM](Documentation/TXM.md) | Trusted Execution Monitor and its documented relationship with SPTM. | Available |
 | PPL | Page Protection Layer and its role in platform integrity. | Planned |
 | PAC / ARM64e | Pointer Authentication and the arm64e architecture at a high level. | Planned |
 | iOS 17 compatibility | Publicly documented security and platform differences across iOS 17 releases. | Planned |
