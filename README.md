@@ -47,6 +47,20 @@ There is currently no confirmed compatibility matrix. Results will be added here
 
 This repository is for research, documentation, and compatibility work. It does not provide instructions for exploiting devices or bypassing platform security protections.
 
+## Documentation
+
+Technical notes and research documents are indexed here so they are easy to find without browsing the repository manually.
+
+| Document | Description | Status |
+| --- | --- | --- |
+| [SPTM](Documentation/SPTM.md) | Secure Page Table Monitor: architecture, relationship with TXM and PPL, and relevance to the project's A15 reference device. | Available |
+| TXM | Trusted Execution Monitor and its documented relationship with SPTM. | Planned |
+| PPL | Page Protection Layer and its role in platform integrity. | Planned |
+| PAC / ARM64e | Pointer Authentication and the arm64e architecture at a high level. | Planned |
+| iOS 17 compatibility | Publicly documented security and platform differences across iOS 17 releases. | Planned |
+
+New documents will be added to this index as they are written and reviewed. Planned entries are not links until their documents exist.
+
 ## Development principles
 
 1. Preserve upstream attribution, notices, and license terms.
